@@ -1,0 +1,21 @@
+package com.example.taskdesk.navigation
+
+import androidx.compose.runtime.Composable
+import androidx.navigation.compose.NavHost
+import androidx.navigation.compose.composable
+import androidx.navigation.compose.rememberNavController
+import com.example.taskdesk.screen.SplashScreen
+import com.example.taskdesk.screen.logingScreen.SignUpScreen
+
+@Composable
+fun AppNavigation() {
+    val navController = rememberNavController()
+    NavHost(navController = navController, startDestination = "Splash"){
+        composable(route = "Splash") {
+            SplashScreen(navController)
+        }
+        composable(route = "SignUp") {
+            SignUpScreen()
+        }
+    }
+}
