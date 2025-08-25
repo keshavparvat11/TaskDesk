@@ -11,6 +11,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.navigation.NavController
 import com.example.taskdesk.screen.logingScreen.SignUpScreen
+import com.google.firebase.auth.FirebaseAuth
 import kotlinx.coroutines.delay
 
 
@@ -24,7 +25,16 @@ import kotlinx.coroutines.delay
     }
     LaunchedEffect(Unit) {
         delay(2000)
+        val auth = FirebaseAuth.getInstance()
+        val currentUser = auth.currentUser
 
-        navController.navigate("SignUp")
+        if (currentUser != null) {
+
+            navController.navigate("Home")
+        } else {
+
+            navController.navigate("SignUp")
+        }
+
     }
 }

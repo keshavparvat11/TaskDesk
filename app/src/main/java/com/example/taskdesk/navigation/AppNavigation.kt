@@ -4,7 +4,10 @@ import androidx.compose.runtime.Composable
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
+import com.example.taskdesk.screen.HomeScreen
 import com.example.taskdesk.screen.SplashScreen
+import com.example.taskdesk.screen.logingScreen.ForgetPasswordScreen
+import com.example.taskdesk.screen.logingScreen.LoginScreen
 import com.example.taskdesk.screen.logingScreen.SignUpScreen
 
 @Composable
@@ -15,7 +18,16 @@ fun AppNavigation() {
             SplashScreen(navController)
         }
         composable(route = "SignUp") {
-            SignUpScreen()
+            SignUpScreen(navController)
+        }
+        composable(route = "Home"){
+            HomeScreen(navController)
+        }
+        composable(route = "Login"){
+            LoginScreen(navController)
+        }
+        composable(route = "ForgetPass"){
+            ForgetPasswordScreen(navController)
         }
     }
 }

@@ -2,6 +2,7 @@ plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.android)
     alias(libs.plugins.kotlin.compose)
+    id("com.google.gms.google-services")
 }
 
 android {
@@ -43,6 +44,22 @@ dependencies {
 
     //Navigation
     implementation(libs.androidx.navigation.compose)
+    // Firebase
+    implementation(platform(libs.firebase.bom))
+    // Add the dependency for the Firebase SDK for Google Analytics
+    implementation(libs.firebase.analytics)
+    //authentication
+    implementation(libs.firebase.auth)
+    // FireStore
+    implementation(libs.google.firebase.firestore.ktx)
+    //viewModel
+    implementation(libs.androidx.lifecycle.viewmodel.ktx)
+    //Coroutine
+    implementation(libs.kotlinx.coroutines.android)
+    // Real time Data Base
+    implementation(libs.firebase.database)
+
+    implementation("androidx.datastore:datastore-preferences:1.1.7")
 
 
     implementation(libs.androidx.core.ktx)
