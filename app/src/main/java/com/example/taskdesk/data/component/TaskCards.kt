@@ -24,7 +24,6 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.shadow
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.unit.dp
-import androidx.core.content.res.ResourcesCompat
 import com.example.taskdesk.model.datatype.Task
 
 
@@ -33,7 +32,6 @@ fun TaskCard(
     task: Task,
     onToggle: () -> Unit,
     onEdit: () -> Unit,
-    onDelete: () -> Unit
 ) {
     Card(
         modifier = Modifier
@@ -56,7 +54,7 @@ fun TaskCard(
                 Text(
                     text = task.text,
                     style = MaterialTheme.typography.titleMedium,
-                    color = if (task.done) Color.Gray else Color.Black
+                    color = if (task.done) Color.Gray else MaterialTheme.colorScheme.primary
                 )
                 if (task.dueTime.isNotBlank()) {
                     Spacer(modifier = Modifier.height(4.dp))
@@ -75,7 +73,6 @@ fun TaskCard(
 @Composable
 fun TaskCardedit(
     task: Task,
-    onToggle: () -> Unit,
     onEdit: () -> Unit,
     onDelete: () -> Unit
 ) {
@@ -96,7 +93,7 @@ fun TaskCardedit(
                 Text(
                     text = task.text,
                     style = MaterialTheme.typography.titleMedium,
-                    color = if (task.done) Color.Gray else Color.Black
+                    color = MaterialTheme.colorScheme.primary
                 )
                 if (task.dueTime.isNotBlank()) {
                     Spacer(modifier = Modifier.height(4.dp))

@@ -79,11 +79,6 @@ fun TasksScreen(taskViewModel: TaskViewModel) {
                     if (edit) {
                         TaskCardedit(
                             task = task,
-                            onToggle = {
-                                CoroutineScope(Dispatchers.IO).launch {
-                                    taskViewModel.updateTask(task.copy(done = !task.done))
-                                }
-                            },
                             onEdit = {
                                 selectedTask = task
                                 showDialog = true
@@ -106,11 +101,6 @@ fun TasksScreen(taskViewModel: TaskViewModel) {
                             onEdit = {
                                 selectedTask = task
                                 showDialog = true
-                            },
-                            onDelete = {
-                                CoroutineScope(Dispatchers.IO).launch {
-                                    taskViewModel.deleteTask(task.id)
-                                }
                             }
                         )
                         Spacer(modifier = Modifier.height(12.dp))
