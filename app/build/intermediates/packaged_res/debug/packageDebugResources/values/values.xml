@@ -14,5 +14,7 @@
     <string name="google_crash_reporting_api_key" translatable="false">AIzaSyCqSm_x1uYGUxSwvqWY_QTtIB3Tj4Nnlbw</string>
     <string name="google_storage_bucket" translatable="false">taskdesk-5219d.firebasestorage.app</string>
     <string name="project_id" translatable="false">taskdesk-5219d</string>
-    <style name="Theme.TaskDesk" parent="android:Theme.Material.Light.NoActionBar"/>
+    <style name="Theme.TaskDesk" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowIsTranslucent">true</item>
+    </style>
 </resources>
