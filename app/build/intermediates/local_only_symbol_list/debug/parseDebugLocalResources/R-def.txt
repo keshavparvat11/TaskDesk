@@ -9,6 +9,9 @@ color teal_700
 color white
 drawable ic_launcher_background
 drawable ic_launcher_foreground
+drawable logo
+drawable logo1
+drawable logo2
 mipmap ic_launcher
 mipmap ic_launcher_foreground
 mipmap ic_launcher_round

@@ -9,6 +9,7 @@ android {
     namespace = "com.example.taskdesk"
     compileSdk = 35
 
+
     defaultConfig {
         applicationId = "com.example.taskdesk"
         minSdk = 24
@@ -17,6 +18,10 @@ android {
         versionName = "1.0"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
+
+        val manifestPlaceholders = mapOf(
+            "admobAppId" to project.properties["ADMOB_APP_ID"]
+        )
     }
 
     buildTypes {
@@ -60,6 +65,9 @@ dependencies {
     implementation(libs.firebase.database)
 
     implementation("androidx.datastore:datastore-preferences:1.1.7")
+
+    //Admob
+    implementation("com.google.android.gms:play-services-ads:24.5.0")
 
 
     implementation(libs.androidx.core.ktx)

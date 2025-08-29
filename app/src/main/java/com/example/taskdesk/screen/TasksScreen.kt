@@ -21,7 +21,7 @@ import androidx.compose.material.icons.filled.Edit
 
 import androidx.compose.ui.graphics.Color
 import com.example.notenest.component.TaskCard
-import com.example.notenest.component.TaskCardedit
+import com.example.notenest.component.TaskCardEdit
 import com.example.taskdesk.model.datatype.Task
 import com.example.taskdesk.viewModel.TaskViewModel
 
@@ -33,7 +33,7 @@ fun TasksScreen(taskViewModel: TaskViewModel) {
     val tasks by taskViewModel.tasks.collectAsState()
     var showDialog by remember { mutableStateOf(false) }
     var selectedTask: Task? by remember { mutableStateOf<Task?>(null) }
-
+    val sortedTasks = tasks.sortedWith(compareBy<Task> { it.done }.thenBy { it.id })
     Scaffold(
         topBar = {
             TopAppBar(title = {
@@ -74,10 +74,10 @@ fun TasksScreen(taskViewModel: TaskViewModel) {
                     .fillMaxSize()
                     .padding(16.dp)
             ) {
-                items(tasks) { task ->
+                items(sortedTasks) { task ->
 
                     if (edit) {
-                        TaskCardedit(
+                        TaskCardEdit(
                             task = task,
                             onEdit = {
                                 selectedTask = task
@@ -97,10 +97,6 @@ fun TasksScreen(taskViewModel: TaskViewModel) {
                                 CoroutineScope(Dispatchers.IO).launch {
                                     taskViewModel.updateTask(task.copy(done = !task.done))
                                 }
-                            },
-                            onEdit = {
-                                selectedTask = task
-                                showDialog = true
                             }
                         )
                         Spacer(modifier = Modifier.height(12.dp))

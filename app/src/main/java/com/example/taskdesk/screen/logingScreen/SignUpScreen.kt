@@ -121,7 +121,7 @@ fun SignUpScreen(navController: NavController) {
                         loading = true
                         authRepo.signUp(email, pass) { success, msg ->
                             loading = false
-                            if (success) navController.navigate("Home")
+                            if (success) navController.navigate("Home"){popUpTo(0) { inclusive = true }}
                             else error = msg
                         }
                     }

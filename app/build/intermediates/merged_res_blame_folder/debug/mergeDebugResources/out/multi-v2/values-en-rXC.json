@@ -1,7 +1,7 @@
 {
     "logs": [
         {
-            "outputFile": "com.example.taskdesk.app-mergeDebugResources-67:/values-en-rXC/values-en-rXC.xml",
+            "outputFile": "com.example.taskdesk.app-mergeDebugResources-72:/values-en-rXC/values-en-rXC.xml",
             "map": [
                 {
                     "source": "C:\\Users\\kesha\\.gradle\\caches\\8.11.1\\transforms\\1714da26a8adfc4cd8be6524581737c9\\transformed\\ui-release\\res\\values-en-rXC\\values-en-rXC.xml",
@@ -55,7 +55,7 @@
                     }
                 },
                 {
-                    "source": "C:\\Users\\kesha\\.gradle\\caches\\8.11.1\\transforms\\9c688692396c0fda7602c8f3e847268e\\transformed\\browser-1.4.0\\res\\values-en-rXC\\values-en-rXC.xml",
+                    "source": "C:\\Users\\kesha\\.gradle\\caches\\8.11.1\\transforms\\bd57882c34976edee5eef246a0648132\\transformed\\browser-1.8.0\\res\\values-en-rXC\\values-en-rXC.xml",
                     "from": {
                         "startLines": "2,3,4,5",
                         "startColumns": "4,4,4,4",

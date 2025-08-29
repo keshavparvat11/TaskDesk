@@ -1,7 +1,7 @@
 {
     "logs": [
         {
-            "outputFile": "com.example.taskdesk.app-mergeDebugResources-67:/values-en-rIN/values-en-rIN.xml",
+            "outputFile": "com.example.taskdesk.app-mergeDebugResources-72:/values-en-rIN/values-en-rIN.xml",
             "map": [
                 {
                     "source": "C:\\Users\\kesha\\.gradle\\caches\\8.11.1\\transforms\\180bb4c22429e945af76323641d5777e\\transformed\\material3-release\\res\\values-en-rIN\\values-en-rIN.xml",
@@ -72,7 +72,7 @@
                     }
                 },
                 {
-                    "source": "C:\\Users\\kesha\\.gradle\\caches\\8.11.1\\transforms\\9c688692396c0fda7602c8f3e847268e\\transformed\\browser-1.4.0\\res\\values-en-rIN\\values-en-rIN.xml",
+                    "source": "C:\\Users\\kesha\\.gradle\\caches\\8.11.1\\transforms\\bd57882c34976edee5eef246a0648132\\transformed\\browser-1.8.0\\res\\values-en-rIN\\values-en-rIN.xml",
                     "from": {
                         "startLines": "2,3,4,5",
                         "startColumns": "4,4,4,4",

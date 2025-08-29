@@ -13,9 +13,14 @@ import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.LineHeightStyle
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
 import androidx.compose.ui.window.Dialog
 import androidx.navigation.NavController
+import com.example.taskdesk.data.component.BannerAdView
 import com.example.taskdesk.viewModel.NotesViewModel
 import com.example.taskdesk.viewModel.TaskViewModel
 import com.google.firebase.auth.FirebaseAuth
@@ -37,25 +42,26 @@ fun HomeScreen(navController: NavController) {
     Scaffold(
         topBar = {
             TopAppBar(
-                title = { Text("TaskDesk ") },
+                title = { Text(
+                    text = "TaskDesk",
+                    fontSize = 22.sp,               // larger title
+                    fontWeight = FontWeight.Bold,    // bold title
+                    maxLines = 1,
+                    overflow = TextOverflow.Ellipsis
+                ) },
                 colors = TopAppBarDefaults.topAppBarColors(
                     MaterialTheme.colorScheme.primary
                 ),
                 actions = {
-                    Icon(
-                        imageVector = Icons.Default.MoreVert, contentDescription = "More",
-                        modifier = Modifier.clickable(onClick = {
-                            more = !more
-                        })
-                    )
+                    IconButton(onClick = { more = !more }) {
+                        Icon(
+                            imageVector = Icons.Default.MoreVert,
+                            contentDescription = "More",
+                            tint = MaterialTheme.colorScheme.onPrimary
+                        )
+                    }
 
 
-//                    TextButton(onClick = {
-//                        auth.signOut()
-//                        navController.navigate("Login") {
-//                            popUpTo("Home") { inclusive = true }
-//                        }
-//                    }) { Text("Logout", color = Color.White) }
                 }
             )
         }
@@ -63,15 +69,22 @@ fun HomeScreen(navController: NavController) {
 
         Column(
             modifier = Modifier
-                .fillMaxSize()
+                .fillMaxWidth()
+                .fillMaxHeight(0.95f)
                 .padding(padding)
         ) {
             TabRow(selectedTabIndex = selectedTab) {
-                Tab(selected = selectedTab == 0, onClick = { selectedTab = 0 }) {
-                    Text("Notes")
+                Tab(selected = selectedTab == 0, onClick = { selectedTab = 0 },
+                        modifier = Modifier.padding(vertical = 12.dp)) {
+                    Text("Notes",
+                        fontSize = 20.sp,
+                        fontWeight = FontWeight.Bold)
                 }
-                Tab(selected = selectedTab == 1, onClick = { selectedTab = 1 }) {
-                    Text("To-Do")
+                Tab(selected = selectedTab == 1, onClick = { selectedTab = 1 },
+                    modifier = Modifier.padding(vertical = 12.dp)) {
+                    Text(text = "Task",
+                        fontSize = 20.sp,
+                        fontWeight = FontWeight.Bold)
                 }
             }
 
@@ -80,6 +93,13 @@ fun HomeScreen(navController: NavController) {
             } else {
                 TasksScreen(tasksViewModel)
             }
+
+        }
+        Box(modifier = Modifier.fillMaxSize().padding(bottom = 5.dp),
+            contentAlignment = Alignment.BottomCenter) {
+
+            BannerAdView()
+
         }
 
 

@@ -1,7 +1,7 @@
 {
     "logs": [
         {
-            "outputFile": "com.example.taskdesk.app-mergeDebugResources-67:/values-v30/values-v30.xml",
+            "outputFile": "com.example.taskdesk.app-mergeDebugResources-72:/values-v30/values-v30.xml",
             "map": [
                 {
                     "source": "C:\\Users\\kesha\\.gradle\\caches\\8.11.1\\transforms\\180bb4c22429e945af76323641d5777e\\transformed\\material3-release\\res\\values-v30\\values-v30.xml",
