@@ -1,119 +1,115 @@
-📌 TaskDesk – Productivity App
+# 📋 TaskDesk – Task & Notes Manager  
 
-TaskDesk is a modern Android app built with Jetpack Compose that helps you stay productive by managing tasks and notes in one place. It also includes daily reset, feedback submission, and AdMob integration for monetization.
+TaskDesk is an Android app built with **Kotlin + Jetpack Compose** that helps you **manage daily tasks and notes** efficiently.  
+It integrates **Firebase Authentication, Firestore, and Realtime Database** with support for **AdMob** and **local preferences**.  
 
-✨ Features
+---
 
-✅ Authentication – Secure login & signup with Firebase Authentication
-✅ Task Management – Add, update, delete tasks in real time (Firebase Realtime Database)
-✅ Daily Reset – Completed tasks automatically reset every new day
-✅ Notes Management – Create and manage notes with Firestore (real-time sync)
-✅ Feedback System – Send feedback directly to Firestore
-✅ AdMob Integration – Banner/Interstitial ads with Google Mobile Ads SDK
-✅ Jetpack Compose UI – Clean, reactive, and modern UI design
-✅ MVVM Architecture – ViewModel + Repository + StateFlow pattern
-✅ DataStore Preferences – Persist last reset date locally
+## ✨ Features  
 
-🛠️ Tech Stack
+- ✅ User authentication with Firebase  
+- ✅ Manage tasks (Add, Update, Delete)  
+- ✅ Notes management synced with Firestore  
+- ✅ Daily task reset (auto unchecks completed tasks)  
+- ✅ Feedback system stored in Firestore  
+- ✅ Clean UI built with Jetpack Compose & Material 3  
+- ✅ AdMob integration  
 
-Kotlin (2.0.21)
+---
 
-Jetpack Compose (Material 3, Navigation, StateFlow)
+## 🛠️ Tech Stack  
 
-Firebase
+- **Kotlin**  
+- **Jetpack Compose** (UI)  
+- **Firebase Authentication**  
+- **Firestore** (Notes & Feedback)  
+- **Realtime Database** (Tasks)  
+- **ViewModel + StateFlow** for state management  
+- **Coroutines** for async work  
+- **DataStore Preferences** for daily reset tracking  
+- **AdMob (Google Mobile Ads SDK)**  
 
-Authentication
+---
 
-Firestore (for notes)
+## 📸 Screenshots  
 
-Realtime Database (for tasks)
+(Add your app screenshots inside a `screenshots/` folder or upload via GitHub issues and replace the links below.)  
 
-Analytics
+### 🔹 Splash Screen  
+![Splash Screen](screenshots/splash.png)  
 
-Google Mobile Ads SDK (AdMob)
+### 🔹 Task List  
+![Task List](screenshots/tasks.png)  
 
-Coroutines & Flow
+### 🔹 Notes Page  
+![Notes Page](screenshots/notes.png)  
 
-DataStore (Preferences)
+---
 
-📂 Project Structure
-com.example.taskdesk/
-│
-├── model/          # Data classes (Task, Note, etc.)
-├── repository/     # Firebase Repositories (TaskRepository, NotesRepository)
-├── viewModel/      # ViewModels (TaskViewModel, NotesViewModel, FeedbackViewModel)
-├── navigation/     # AppNavigation (Compose Navigation graph)
-├── ui/             # Composables for Tasks, Notes, Feedback, etc.
-└── MainActivity.kt # Entry point
+## 🚀 Getting Started  
 
-⚙️ Setup Instructions
+Follow these steps to set up the project locally:  
 
-Clone the repository
+1. **Clone the repo**  
+   ```bash
+   git clone https://github.com/keshavparvat11/TaskDesk.git
+   cd taskdesk
+   ```
 
-git clone https://github.com/keshavparvat11/TaskDesk.git
-cd taskdesk
+2. **Open in Android Studio**  
+   - Use **Android Studio Giraffe or newer**.  
+   - Make sure you have **Android SDK 24+**.  
 
+3. **Setup Firebase**  
+   - Create a Firebase project at [Firebase Console](https://console.firebase.google.com/).  
+   - Enable **Authentication, Firestore, and Realtime Database**.  
+   - Download `google-services.json` and place it inside:  
+     ```
+     app/
+     ```
 
-Add Firebase to the project
+4. **Run the project**  
+   - Connect a device/emulator.  
+   - Hit **Run ▶** in Android Studio.  
 
-Create a Firebase project in the Firebase Console
+---
 
-Add an Android app with package name com.example.taskdesk
+## 📂 Project Structure  
 
-Download google-services.json and place it in:
+```
+📦 com.example.taskdesk
+ ┣ 📂 model          # Data models (Task, Note, etc.)
+ ┣ 📂 repository     # Firebase Repositories
+ ┣ 📂 viewModel      # ViewModels (TaskViewModel, NotesViewModel, FeedbackViewModel)
+ ┣ 📂 navigation     # App Navigation (Jetpack Compose Navigation)
+ ┣ 📂 ui             # UI Theme, Components
+ ┣ MainActivity.kt   # Entry point
+ ┗ AndroidManifest.xml
+```
 
-app/google-services.json
+---
 
+## 📜 License  
 
-Enable Firebase services
+This project is **free to use for personal and educational purposes**.  
 
-Authentication → Enable Email/Password
+- ✅ You may use, modify, and learn from this code.  
+- ❌ You may **NOT re-upload, redistribute, or publish** this project as your own (on GitHub, Play Store, or elsewhere).  
 
-Firestore Database → Start in test mode (or set rules)
+If you’d like to contribute, please open a Pull Request instead of re-uploading.  
 
-Realtime Database → Start in test mode (or set rules)
+---
 
-AdMob Setup
+## 🤝 Contributing  
 
-Replace the test App ID in AndroidManifest.xml with your own from AdMob Console
+Contributions are welcome! 🚀  
+- Fork the repo  
+- Create a new branch (`feature/my-feature`)  
+- Commit your changes  
+- Open a Pull Request  
 
-Build & Run
+---
 
-Open the project in Android Studio (latest version recommended)
+## ⭐ Support  
 
-Run on emulator or real device (min SDK 24)
-
-📸 Screenshots
-
-(You can add screenshots of your app here for better presentation!)
-
-🚀 Future Improvements
-
-Dark mode UI
-
-Push notifications (Firebase Cloud Messaging)
-
-Google Sign-In
-
-Offline-first support with Room DB cache
-
-🤝 Contributing
-
-Contributions are welcome! If you’d like to improve TaskDesk:
-
-Fork the repo
-
-Create a new branch (feature/your-feature)
-
-Commit changes
-
-Push and open a PR
-
-📜 License
-This project is free to use for personal and educational purposes.
-
-✅ You can use, modify, and learn from this code.
-
-❌ You are not allowed to upload or redistribute this project as your own on GitHub, Play Store, or any other platform.
-
-If you want to contribute or collaborate, please open a Pull Request instead of re-uploading.
+If you find this project useful, don’t forget to **star the repo** ⭐ on GitHub!  
