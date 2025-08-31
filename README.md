@@ -33,27 +33,27 @@ It integrates **Firebase Authentication, Firestore, and Realtime Database** with
 
 ## 📸 Screenshots  
 
-(Add your app screenshots inside a `screenshots/` folder or upload via GitHub issues and replace the links below.)  
+(Add your app screenshots inside a `screenshorts/` folder or upload via GitHub issues and replace the links below.)  
+
 ### Logo
-![Logo](screenshorts/logo.PNG)
+<img src="screenshorts/logo.PNG" alt="Logo" width="200"/>
 
 ### 🔹 Splash Screen  
-![Splash Screen](screenshorts/SplashScreen.jpg)  
+<img src="screenshorts/SplashScreen.jpg" alt="Splash Screen" width="300"/>
 
 ### Login Screen
-![Login](screenshorts/LogingScreen.jpg)
+<img src="screenshorts/LogingScreen.jpg" alt="Login Screen" width="300"/>
 
 ### Signup Screen
-![Signup](screenshorts/SignUpScreen.jpg)
+<img src="screenshorts/SignUpScreen.jpg" alt="Signup Screen" width="300"/>
 
 ### 🔹 Task List  
-![Task List](screenshorts/TaskScreen.jpg)  
+<img src="screenshorts/TaskScreen.jpg" alt="Task List" width="300"/>
 
 ### 🔹 Notes Page  
-![Notes Page](screenshorts/NoteScreen.jpg)  
+<img src="screenshorts/NoteScreen.jpg" alt="Notes Page" width="300"/>
 
 ---
-
 ## 🚀 Getting Started  
 
 Follow these steps to set up the project locally:  
