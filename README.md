@@ -33,7 +33,6 @@ It integrates **Firebase Authentication, Firestore, and Realtime Database** with
 
 ## 📸 Screenshots  
 
-(Add your app screenshots inside a `screenshorts/` folder or upload via GitHub issues and replace the links below.)  
 
 ### Logo
 <img src="screenshorts/logo.PNG" alt="Logo" width="200"/>
